@@ -1,7 +1,7 @@
 # EventPlanner — Gestor de Eventos y Confirmación de Asistencia (RSVP)
 
 - **Estudiante:** Carlos Josué Cienfuegos Mejía
-- **Docente:** Juan José Santos Escobar
+- **Docente:** José Orlando Girón Barrera
 - **Tecnologías:** Swift 5.9, SwiftUI, Arquitectura MVVM, Firebase Authentication, Cloud Firestore
 - **Fecha de entrega:** 03 de diciembre de 2026
 
